@@ -1,0 +1,245 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	background-color: grey;
+}
+
+nav {
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: grey;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: black;
+}
+
+}
+
+.header {
+	background-color: black;
+	padding: 30px;
+	text-align: center;
+	font-size: 35px;
+	color: grey;
+}
+
+.column1 {
+	background-color: black;
+	float: left;
+	width: 50%;
+	padding: 10px;
+	color: grey;
+	border:2px solid red;
+	text-align: center;
+}
+
+.column2 {
+	background-color: black;
+	float: left;
+	width: 33.3%;
+	padding: 10px;
+	color: grey;
+	border:2px solid red;
+	text-align: center;
+}
+
+.column3 {
+	background-color: black;
+	float: left;
+	width: 25%;
+	padding: 10px;
+	color: grey;
+	border:2px solid red;
+	text-align: center;
+}
+
+.row:after {
+	content: "";
+	display: table;
+	clear: both;
+	background-color: black;
+}
+
+.footer {
+	background-color: black;
+	padding: 10px;
+	text-align: center;
+	color: grey;
+}
+
+.history {
+	height: 100%;
+}
+
+.MMAF {
+	height: 100%;
+}
+
+.Fighters{ 
+	width: 90%;
+	height: 90%;
+}
+
+.Hist {
+	width: 90%;
+	height: 90%;
+}
+
+article {
+	
+	background-color: black;
+	float: left;
+	color: grey;
+	padding: 10px;
+	width:100%;
+	text-align: left;
+	font-size: 20px;
+	
+}
+
+.profiles {
+	
+	float: right;
+	height: 40%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}	
+
+.stats {
+	
+	float: right;
+	height: 40%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.Early {
+	
+	float: Left;
+	height: 40%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.OverviewV {
+	
+	Float: right;
+	height: 40%;
+	width: 40%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.Ancient {
+	
+	Float: right;
+	height: 40%;
+	width: 35%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.ValeT {
+	
+	Float: left;
+	height: 37%;
+	width: 30%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.Gracie {
+	
+	Float: right;
+	height: 40%;
+	width: 40%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.UFC1 {
+	
+	Float: right;
+	height: 40%;
+	width: 40%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.Zuffa {
+	
+	Float: left;
+	height: 30%;
+	width: 30%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.UltimateF {
+	
+	Float: right;
+	height: 40%;
+	width: 40%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.WomenMMA {
+	
+	Float: right;
+	height: 40%;
+	width: 40%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.SuperS {
+	
+	Float: left;
+	height: 40%;
+	width: 40%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
+
+.Logos {
+	
+	Float: right;
+	height: 40%;
+	width: 40%;
+	padding-left: 10px;
+	padding-right: 10px;
+	
+}
